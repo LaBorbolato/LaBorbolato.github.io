@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "papers": [
   {
    "title": "Age dependence of the radial metallicity gradient in the Galactic disc with LAMOST and Gaia",
@@ -2024,26 +2024,6 @@
     "2017ApJ...850...25L"
    ],
    "added": "2017-11-01"
-  },
-  {
-   "title": "The AMBRE project: Iron-peak elements in the solar neighbourhood",
-   "authors": "Mikolaitis et al.",
-   "year": "2017",
-   "pubdate": "2017-04-01",
-   "url": "https://doi.org/10.1051/0004-6361/201629629",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2017A%26A...600A..22M/abstract",
-   "arxiv": "1612.07622",
-   "categories": [
-    "chemical"
-   ],
-   "ids": [
-    "10.1051/0004-6361/201629629",
-    "10.48550/arXiv.1612.07622",
-    "2016arXiv161207622M",
-    "2017A&A...600A..22M",
-    "arXiv:1612.07622"
-   ],
-   "added": "2017-04-01"
   },
   {
    "title": "Galactic archaeology with asteroseismology and spectroscopy: Red giants observed by CoRoT and APOGEE",

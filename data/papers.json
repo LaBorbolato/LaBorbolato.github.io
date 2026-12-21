@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "papers": [
+  {
+   "title": "The Evolution of the r-Process Fraction in the Milky Way Disk",
+   "authors": "Huntzinger et al.",
+   "year": "2026",
+   "pubdate": "2026-12-01",
+   "url": "https://arxiv.org/abs/2612.29290",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv261229290H/abstract",
+   "arxiv": "2612.29290",
+   "categories": [
+    "chemical"
+   ],
+   "ids": [
+    "2026arXiv261229290H",
+    "arXiv:2612.29290"
+   ],
+   "added": "2026-12-21"
+  },
   {
    "title": "Age dependence of the radial metallicity gradient in the Galactic disc with LAMOST and Gaia",
    "authors": "Jing et al.",

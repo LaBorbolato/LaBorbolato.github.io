@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
   {
    "title": "The Evolution of the r-Process Fraction in the Milky Way Disk",
@@ -1481,8 +1481,10 @@
    ],
    "ids": [
     "10.1093/mnras/staa3966",
+    "10.48550/arXiv.2009.03346",
     "2020MNRAS.tmp.3721B",
     "2020arXiv200903346B",
+    "2020arXiv200903346S",
     "2021MNRAS.502..260B",
     "arXiv:2009.03346"
    ],

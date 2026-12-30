@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "title": "Nonmonotonic Age-Metallicity Relations across the Galactic Disk Revealed by APOGEE Red Clump Stars",
+   "authors": "Wang et al.",
+   "year": "2027",
+   "pubdate": "2027-01-01",
+   "url": "https://doi.org/10.3847/1538-4357/aec4d8",
+   "ads": "https://ui.adsabs.harvard.edu/abs/2027ApJ..1014...52W/abstract",
+   "arxiv": "2611.22091",
+   "categories": [
+    "chemical"
+   ],
+   "ids": [
+    "10.3847/1538-4357/aec4d8",
+    "10.48550/arXiv.2611.22091",
+    "2026arXiv261122091W",
+    "2027ApJ..1014...52W",
+    "arXiv:2611.22091"
+   ],
+   "added": "2026-11-26"
+  },
   {
    "title": "The Evolution of the r-Process Fraction in the Milky Way Disk",
    "authors": "Huntzinger et al.",
@@ -127,24 +147,6 @@
     "10.48550/arXiv.2611.05470",
     "2026arXiv261105470M",
     "arXiv:2611.05470"
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "title": "Non-monotonic Age-metallicity Relations Across the Galactic Disk Revealed by APOGEE Red Clump Stars",
-   "authors": "Wang et al.",
-   "year": "2026",
-   "pubdate": "2026-11-01",
-   "url": "https://arxiv.org/abs/2611.22091",
-   "ads": "https://ui.adsabs.harvard.edu/abs/2026arXiv261122091W/abstract",
-   "arxiv": "2611.22091",
-   "categories": [
-    "chemical"
-   ],
-   "ids": [
-    "10.48550/arXiv.2611.22091",
-    "2026arXiv261122091W",
-    "arXiv:2611.22091"
    ],
    "added": "2026-11-26"
   },
@@ -1483,7 +1485,6 @@
     "10.1093/mnras/staa3966",
     "10.48550/arXiv.2009.03346",
     "2020MNRAS.tmp.3721B",
-    "2020arXiv200903346B",
     "2020arXiv200903346S",
     "2021MNRAS.502..260B",
     "arXiv:2009.03346"
